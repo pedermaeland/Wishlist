@@ -1770,3 +1770,32 @@ select:focus-visible {
         font-size: 0.75rem;
     }
 }
+
+/* Keep both simracing alternatives visible for an easy comparison. */
+.simracing-contribution {
+    max-width: 52rem;
+}
+
+.simracing-contribution > section {
+    margin-top: 2rem;
+}
+
+.simracing-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.simracing-options .wish-sub {
+    max-width: none;
+}
+
+.simracing-options .wish-image {
+    height: 12rem;
+}
+
+@media (max-width: 46rem) {
+    .simracing-options {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
